@@ -5,7 +5,8 @@
 
 This project focuses on analysing employee data using Excel and Microsoft Power BI. The dashboard provides insights into workforce distribution, employee attrition, compensation, and attrition costs.
 
-The project uses a cleaned employee dataset containing 49,975 employee records.
+The project uses a cleaned employee dataset containing 49,975 employee recordsand the raw dataset is attached in this repository.
+
 
 ##  Project Objectives
 
