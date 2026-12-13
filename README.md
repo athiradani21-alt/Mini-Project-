@@ -89,7 +89,7 @@ Provides a summary of the organisation's workforce.
 - Gender
 - Age Group
 - Job Role
-  ## Dashboard Visual
+  
   
 
 ### Page 2 – Attrition Analysis
