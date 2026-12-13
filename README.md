@@ -89,6 +89,8 @@ Provides a summary of the organisation's workforce.
 - Gender
 - Age Group
 - Job Role
+  ## Dashboard Visual
+  
 
 ### Page 2 – Attrition Analysis
 
@@ -173,48 +175,55 @@ Total Attrition Cost =
 SUM(Data[Attrition cost])
 ```
 
-##  Tenure Group Calculation
 
-```dax
-Tenure Group =
-SWITCH(
-    TRUE(),
-    Data[Years at Company] < 2, "< 2 Years",
-    Data[Years at Company] <= 5, "2–5 Years",
-    "> 5 Years"
-)
-## Key Insights & Findings
+### Key Insights & Findings
 
 The HR Analytics Dashboard provides the following key findings based on the employee dataset:
 
-### 1. Workforce Overview
-- The dataset contains **49,975 employee records**.
-- The average monthly income is approximately **11,031.95**.
-- Employee demographics can be analysed based on age, gender, department, and job role.
+1. Workforce Overview
 
-### 2. Employee Attrition
-- A total of **8,161 employees** have left the organisation.
-- **41,815 employees** are currently classified as staying.
-- The overall attrition rate is approximately **16.33%**.
-- Department-wise and job-role-wise analysis helps identify where employee turnover is concentrated.
+The dataset contains 49,976 employee records.
 
-### 3. Compensation Analysis
-- The average monthly income is approximately **11,031.95**.
-- Income comparisons across departments and job levels help understand compensation distribution.
-- Comparing the average income of employees who left and those who stayed provides additional insight into workforce compensation patterns.
+The average monthly income is approximately 11,031.95.
 
-### 4. Financial Impact of Attrition
-- The total recorded attrition cost is **203,680,000**.
-- Department-wise attrition cost analysis helps identify the financial impact of employee turnover.
-- Monitoring attrition costs can support workforce planning and employee retention strategies.
+Employee demographics can be analysed based on age, gender, department, and job role.
 
-### 5. Employee Tenure Analysis
-- Employees are grouped according to their years of service.
-- Tenure analysis helps examine workforce distribution across different experience levels.
-- Comparing tenure groups with attrition can help identify employee retention patterns.
+2. Employee Attrition
 
-### 6. Overall Conclusion
+A total of 8,161 employees have left the organisation.
 
-The analysis highlights the importance of monitoring employee attrition, compensation, and workforce distribution. The dashboard provides an interactive way to explore HR data and identify patterns that can support data-driven human resource management decisions.
+41,815 employees are currently classified as staying.
 
+The overall attrition rate is approximately 16.33%.
+
+Department-wise and job-role-wise analysis helps identify where employee turnover is concentrated.
+
+3. Compensation Analysis
+
+The average monthly income is approximately 11,031.95.
+
+Income comparisons across departments and job levels help understand compensation distribution.
+
+Comparing the average income of employees who left and those who stayed provides additional insight into workforce compensation patterns.
+
+4. Financial Impact of Attrition
+
+The total recorded attrition cost is 203,680,000.
+
+Department-wise attrition cost analysis helps identify the financial impact of employee turnover.
+
+Monitoring attrition costs can support workforce planning and employee retention strategies.
+
+5. Employee Tenure Analysis
+
+Employees are grouped according to their years of service.
+
+Tenure analysis helps examine workforce distribution across different experience levels.
+
+Comparing tenure groups with attrition can help identify employee retention patterns.
+
+6. Overall Conclusion
+
+The analysis highlights the importance of monitoring employee attrition, compensation, and workforce distribution.
+The dashboard provides an interactive way to explore HR data and identify patterns that can support data-driven human resource management decision
 
