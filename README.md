@@ -24,6 +24,47 @@ The project uses a cleaned employee dataset containing 49,975 employee records.
 - Power Query
 - DAX (Data Analysis Expressions)
 
+ ## 🧹 Data Preprocessing
+
+Before creating the Power BI dashboard, the employee dataset was cleaned and prepared to improve data quality, consistency, and accuracy.
+
+The following data preprocessing steps were performed:
+
+### 1. Data Inspection
+- Examined the dataset structure and column names.
+- Identified missing values and inconsistent records.
+- Checked data types and formatting.
+- Reviewed numerical and categorical columns.
+
+### 2. Handling Missing Values
+- Identified blank and NA values.
+- Reviewed missing values in important columns.
+- Handled missing records appropriately to maintain data quality.
+
+### 3. Removing Duplicate Records
+- Checked for duplicate employee records.
+- Removed duplicate entries where identified.
+- Ensured employee records were not unnecessarily repeated.
+
+### 4. Handling Invalid Values
+- Identified negative values in Monthly Income.
+- Reviewed invalid numerical entries.
+- Corrected data inconsistencies where appropriate.
+- Checked numerical columns for unrealistic values.
+
+### 5. Data Type Correction
+- Converted numerical columns into appropriate numeric data types.
+- Ensured categorical columns were formatted consistently.
+- Checked date and other relevant fields.
+
+### 6. Data Transformation
+Created additional calculated columns to support dashboard analysis:
+
+- **Attrition Flag:** Converts attrition status into numerical values (1 = Yes, 0 = No).
+- **Age Group:** Groups employees into different age categories.
+- **Tenure Group:** Categorises employees based on Years at Company.
+
+
 ## 📊 Data Visualization
 
 ### Page 1 – Executive Overview
