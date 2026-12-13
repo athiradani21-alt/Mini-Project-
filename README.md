@@ -1,13 +1,13 @@
 # Mini-Project-
 # HR Analytics Dashboard – Power BI and using Excel
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on analysing employee data using Microsoft Power BI. The dashboard provides insights into workforce distribution, employee attrition, compensation, and attrition costs.
 
 The project uses a cleaned employee dataset containing 49,975 employee records.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyse overall employee demographics.
 - Identify employee attrition patterns.
@@ -17,14 +17,14 @@ The project uses a cleaned employee dataset containing 49,975 employee records.
 - Evaluate the financial impact of employee attrition.
 - Explore employee tenure distribution.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - Microsoft Power BI
 - Microsoft Excel
 - Power Query
 - DAX (Data Analysis Expressions)
 
- ## 🧹 Data Preprocessing
+ ##  Data Preprocessing
 
 Before creating the Power BI dashboard, the employee dataset was cleaned and prepared to improve data quality, consistency, and accuracy.
 
@@ -65,7 +65,7 @@ Created additional calculated columns to support dashboard analysis:
 - **Tenure Group:** Categorises employees based on Years at Company.
 
 
-## 📊 Data Visualization
+##  Data Visualization
 
 ### Page 1 – Executive Overview
 
@@ -171,7 +171,7 @@ Total Attrition Cost =
 SUM(Data[Attrition cost])
 ```
 
-## 📅 Tenure Group Calculation
+##  Tenure Group Calculation
 
 ```dax
 Tenure Group =
@@ -181,4 +181,38 @@ SWITCH(
     Data[Years at Company] <= 5, "2–5 Years",
     "> 5 Years"
 )
-`
+## Key Insights & Findings
+
+The HR Analytics Dashboard provides the following key findings based on the employee dataset:
+
+### 1. Workforce Overview
+- The dataset contains **49,975 employee records**.
+- The average monthly income is approximately **11,031.95**.
+- Employee demographics can be analysed based on age, gender, department, and job role.
+
+### 2. Employee Attrition
+- A total of **8,161 employees** have left the organisation.
+- **41,815 employees** are currently classified as staying.
+- The overall attrition rate is approximately **16.33%**.
+- Department-wise and job-role-wise analysis helps identify where employee turnover is concentrated.
+
+### 3. Compensation Analysis
+- The average monthly income is approximately **11,031.95**.
+- Income comparisons across departments and job levels help understand compensation distribution.
+- Comparing the average income of employees who left and those who stayed provides additional insight into workforce compensation patterns.
+
+### 4. Financial Impact of Attrition
+- The total recorded attrition cost is **203,680,000**.
+- Department-wise attrition cost analysis helps identify the financial impact of employee turnover.
+- Monitoring attrition costs can support workforce planning and employee retention strategies.
+
+### 5. Employee Tenure Analysis
+- Employees are grouped according to their years of service.
+- Tenure analysis helps examine workforce distribution across different experience levels.
+- Comparing tenure groups with attrition can help identify employee retention patterns.
+
+### 6. Overall Conclusion
+
+The analysis highlights the importance of monitoring employee attrition, compensation, and workforce distribution. The dashboard provides an interactive way to explore HR data and identify patterns that can support data-driven human resource management decisions.
+
+
