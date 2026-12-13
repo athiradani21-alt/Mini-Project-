@@ -135,6 +135,7 @@ Examines employee compensation, income distribution, and financial impact.
 - Tenure Group
 
 ## 📐 DAX Measures
+- These are the DAX measures implemented :
 
 ### Total Employees
 ```dax
