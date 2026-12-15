@@ -135,7 +135,12 @@ Examines employee compensation, income distribution, and financial impact.
 - Job Level
 - Gender
 - Tenure Group
-  ![DASHBOARD VISUALS](Images/PAGE 1 Dashboard.png)
+
+  ![Dashboard Page 1](./Images/PAGE%201%20Dashboard.png)
+
+![Dashboard Page 2](./Images/Page%202%20Dashboard.png)
+
+![Dasboard Page 3](./Images/Page%203%20Dasboard.png)
   
 
 ## 📐 DAX Measures
