@@ -147,7 +147,7 @@ Examines employee compensation, income distribution, and financial impact.
 ![Dasboard Page 3](./Images/Page%203%20Dasboard.png)
   
 
-## 📐 DAX Measures
+##  DAX Measures
 - These are the DAX measures implemented :
 
 ### Total Employees
